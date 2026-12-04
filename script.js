@@ -183,6 +183,7 @@
     [/hifu|lift|sag|tight|contour|body|fat|slim/, () => `For lifting we offer <b>12D HIFU</b> (full face), plus body contouring and wellness options. Start with a consultation about your goals.`],
     [/doctor|derma|nurse|licensed|safe/, () => `Glow Avenue offers doctor-led aesthetic options, and IV drips are nurse-assisted. Every plan starts with a consultation.`],
     [/lash|nail|mani|pedi/, () => `Yes! We do <b>lash services</b> and <b>manicure & pedicure</b>, perfect to finish your glow day.`],
+    [/servic|serbisyo|offer|treatment|procedure|anong? meron|what do you do|specializ/, () => `Here's what we offer at Glow Avenue:<br>${CATS.map(c => `<b>${esc(c.title)}</b>: ${c.items.map(([n]) => esc(n)).join(', ')}`).join('<br>')}<br><br>Rates and current promos are shared by message.` + BOOK],
     [/hi|hello|good|kumusta|hey/, () => `Hi! ✨ Ask me about treatments, hours, location or how to book.`]
   ];
   const QUICK = ['Hours', 'Location', 'Prices', 'Hydra facial', 'Is Gluta safe?', 'Hair removal', 'Book'];
